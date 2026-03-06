@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Course Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Course Registration Portal</h2>
+
+    <p><strong>Name:</strong> <span id="displayName"></span></p>
+    <p><strong>Matric No:</strong> <span id="displayMatric"></span></p>
+
+    <h3>Select Courses</h3>
+
+    <div class="course">
+        <input type="checkbox" value="3" onclick="calculate()"> MTH101 (3 Units)
+    </div>
+
+    <div class="course">
+        <input type="checkbox" value="2" onclick="calculate()">GST111 (2 Units)
+    </div>
+
+   
+
+    <div class="course">
+        <input type="checkbox" value="3" onclick="calculate()"> PHY101 (2 Units)
+    </div>
+
+    <div class="course">
+        <input type="checkbox" value="2" onclick="calculate()"> CYB103 (2 Units)
+    </div>
+ <div class="course">
+        <input type="checkbox" value="4" onclick="calculate()"> PHY107(2 Units)
+ <div class="course">
+     <input type="checkbox" value="4" onclick="calculate()"> LIB101(2 Units)
+ </div>
+ <div class="course">
+     <input type="checkbox" value="4" onclick="calculate()"> CYB101(2 Units)
+ </div>
+ <div class="course">
+     <input type="checkbox" value="4" onclick="calculate()"> STA111(2 Units)
+ </div>
+ <div class="course">
+     <input type="checkbox" value="4" onclick="calculate()"> COS101(2 Units)
+ </div>
+    <h3>Total Units: <span id="total">0</span></h3>
+
+    <button onclick="submitRegistration()">Submit Registration</button>
+    <button onclick="window.print()">Print</button>
+
+    <div id="summary"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
